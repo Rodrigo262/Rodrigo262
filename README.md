@@ -21,4 +21,4 @@ Software developer with **7+ years of experience**, focused on **.NET backends**
 
 <!-- TODO: sustituye TU-PERFIL por tu usuario de LinkedIn -->
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Rodrigo_Díaz--Hellín-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/rodrigodhv262/)
-[![GitHub](https://img.shields.io/badge/GitHub-Rodrigo262-181717?style=flat&logo=github)](https://github.com/Rodrigo262)
+[![Portfolio](https://img.shields.io/badge/Portfolio-rodrigo--diazhellin.vercel.app-000000?style=flat&logo=vercel)](https://rodrigo-diazhellin.vercel.app/)
